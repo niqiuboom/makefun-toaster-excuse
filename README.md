@@ -1,9 +1,9 @@
-# Toaster Excuse
+# The Toaster Resigns
 
-Entry for the make.fun competition "The Funniest One-Line Excuse Your Toaster Gave for Burning Your Breakfast".
-`main.py` writes one line (108 chars) to `/output/entry.txt`. No network, deterministic.
+A one-line excuse from a toaster that has finally had enough.
+Running `main.py` writes the excuse to `/output/entry.txt`.
 
-Competition: [make.fun bounty](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076)
+Submitted to the [make.fun bounty](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076).
 
 ![make.fun](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076.svg)
 ![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076/niqiuboom/makefun-toaster-excuse/rank.svg)

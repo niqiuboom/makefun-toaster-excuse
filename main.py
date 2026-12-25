@@ -1,14 +1,19 @@
-"""Toaster excuse entry: writes one line to /output/entry.txt."""
-import os
+"""A toaster's one-line excuse, delivered to a file."""
 
-LINE = "You have left my crumb tray unemptied since Easter, so I cremated your toast as a formal resignation letter."
+from pathlib import Path
 
-def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(LINE)
+EXCUSE = (
+    "You have left my crumb tray unemptied since Easter, "
+    "so I cremated your toast as a formal resignation letter."
+)
+
+
+def main() -> None:
+    # Deterministic output: the same resignation, every run.
+    output_path = Path("/output/entry.txt")
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    output_path.write_text(EXCUSE + "\n", encoding="utf-8")
+
 
 if __name__ == "__main__":
     main()
-# Deterministic: same line every run, no network.
-# Revised: excuse kept under 120 chars for the one-line rule.
